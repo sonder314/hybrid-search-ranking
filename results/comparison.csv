@@ -1,0 +1,12 @@
+family,system,ndcg_at_10,mean_hit_normalized_ap,mrr
+fusion,Convex Dense+SPLADE,0.3614,0.4027,0.5869
+fusion,Z-score average,0.3533,0.3928,0.5711
+single retriever,SPLADE,0.3528,0.3920,0.5821
+LTR,RankNet,0.3520,0.3880,0.5632
+fusion,Min-max average,0.3507,0.3921,0.5734
+LTR,LambdaRank,0.3454,0.3836,0.5578
+fusion,Raw sum,0.3420,0.3823,0.5707
+fusion,RRF all,0.3394,0.3792,0.5543
+single retriever,ColBERT,0.3290,0.3673,0.5386
+single retriever,Dense,0.3166,0.3384,0.5101
+single retriever,BM25,0.2939,0.3739,0.5047
